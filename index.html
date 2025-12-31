@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NeruvaCloud – Zryoon | Premium Cloud & Hosting</title>
+  <link rel="icon" href="/img/favicon.jpg" />
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Promo Banner -->
+  <div class="promo-banner">
+    <div class="promo-content">
+      <span class="promo-text">🎉 Flash Sale: Diskon 20% VPS 4GB hari ini!</span>
+      <a href="#products" class="promo-link">Dapatkan Sekarang →</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap">
+      <div class="header-top">
+        <div class="brand">
+          <span class="brand-icon">☁️</span>
+          <span class="brand-name">NeruvaCloud</span>
+        </div>
+        <nav class="nav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#products" class="nav-link">Products</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#testimonials" class="nav-link">Reviews</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <div class="mobile-menu-btn">☰</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-left">
+            <h1 class="hero-title">Premium Cloud & Hosting Solutions</h1>
+            <p class="hero-subtitle">Super cepat, aman, dan terjangkau untuk semua kebutuhan Anda</p>
+            <div class="hero-features">
+              <div class="feature-badge">⚡ 99.9% Uptime</div>
+              <div class="feature-badge">🚀 Super Cepat</div>
+              <div class="feature-badge">🛡️ Aman</div>
+            </div>
+            <div class="cta-buttons">
+              <button id="buyNowBtn" class="btn btn-primary btn-lg">Buy Now</button>
+              <a href="https://wa.me/6285137445216" target="_blank" class="btn btn-secondary btn-lg">Contact Admin</a>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="hero-stats">
+              <div class="stat-box">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Happy Customers</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">99.9%</div>
+                <div class="stat-label">Uptime</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+      <div class="wrap">
+        <h2 class="section-title">Kategori Layanan Hosting</h2>
+        <div id="categories" class="categories-container"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="wrap">
+        <h2 class="section-title">About NeruvaCloud – Zryoon</h2>
+        <div class="about-grid">
+          <div class="about-content">
+            <p>NeruvaCloud adalah perusahaan hosting dan solusi cloud yang fokus pada performa, keamanan, dan harga terjangkau. Kami melayani komunitas game, developer, dan bisnis kecil hingga menengah dengan teknologi terkini.</p>
+            <h3>Visi & Misi</h3>
+            <ul>
+              <li>Menjadi penyedia cloud & hosting terpercaya dengan teknologi modern dan inovatif.</li>
+              <li>Menyediakan layanan cepat, stabil, dan mudah diakses oleh semua kalangan.</li>
+              <li>Memberikan support terbaik dan harga yang kompetitif di industri.</li>
+            </ul>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <h4>High Performance</h4>
+              <p>Server tercepat dengan uptime 99.9%</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🚀</div>
+              <h4>Support Cepat</h4>
+              <p>Tim support 24/7 siap membantu</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">💰</div>
+              <h4>Harga Terjangkau</h4>
+              <p>Paket murah tanpa mengurangi kualitas</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🛡️</div>
+              <h4>Proteksi DDoS</h4>
+              <p>Keamanan anti lag dan anti DDoS terjamin</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="wrap">
+        <h2 class="section-title">Testimoni Pelanggan (10+ Reviews)</h2>
+        <div id="testimonialsGrid" class="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- Reviews & Rating Section -->
+    <section id="reviews" class="reviews-section">
+      <div class="wrap">
+        <h2 class="section-title">Kritik, Saran & Rating</h2>
+        <div class="review-container">
+          <div class="review-form-wrapper">
+            <h3>Bagikan Pengalaman Anda</h3>
+            <form id="reviewForm" class="review-form">
+              <div class="form-group">
+                <label>Nama Anda</label>
+                <input id="revName" type="text" placeholder="Masukkan nama" required>
+              </div>
+              <div class="form-group">
+                <label>Kritik & Saran</label>
+                <textarea id="revText" placeholder="Bagikan pengalaman Anda..." required></textarea>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Rating</label>
+                  <select id="revRating">
+                    <option value="5">⭐⭐⭐⭐⭐ (5 Bintang)</option>
+                    <option value="4">⭐⭐⭐⭐ (4 Bintang)</option>
+                    <option value="3">⭐⭐⭐ (3 Bintang)</option>
+                    <option value="2">⭐⭐ (2 Bintang)</option>
+                    <option value="1">⭐ (1 Bintang)</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim Review</button>
+            </form>
+          </div>
+          <div class="reviews-list-wrapper">
+            <h3>Review Terbaru</h3>
+            <div id="latestReviews" class="reviews-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="wrap">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>WhatsApp Group</h3>
+            <a href="https://chat.whatsapp.com/HFWoB6WcqEp6uz0J5MXpcj?mode=ems_copy_t" target="_blank">Join WhatsApp Group</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <a href="https://wa.me/6285137445216" target="_blank">+62 851-3744-5216</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">👾</div>
+            <h3>Discord</h3>
+            <a href="http://discord.gg/Y6Jt8mRxtt" target="_blank">discord.gg/Y6Jt8mRxtt</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📱</div>
+            <h3>Telegram</h3>
+            <a href="http://t.me/NeruvaCloud_Zryoon" target="_blank">t.me/NeruvaCloud_Zryoon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-content">
+        <div class="footer-left">© <span id="year"></span> NeruvaCloud – Zryoon. All rights reserved.</div>
+        <div class="footer-right">
+          <a href="http://discord.gg/Y6Jt8mRxtt" target="_blank">Discord</a> • <a href="http://t.me/NeruvaCloud_Zryoon" target="_blank">Telegram</a> • <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floatingWa" class="floating-wa" href="https://wa.me/6285137445216" target="_blank" title="Chat via WhatsApp">
+    💬 WhatsApp
+  </a>
+
+  <!-- Chat Widget -->
+  <div id="chatWidget" class="chat-widget">
+    <div class="chat-header">
+      <span>Customer Support</span>
+      <button id="chatToggle" class="chat-toggle">−</button>
+    </div>
+    <div id="chatMessages" class="chat-messages"></div>
+    <div class="chat-input">
+      <input id="chatInput" type="text" placeholder="Tulis pesan...">
+      <button id="chatSend" class="btn-send">Kirim</button>
+    </div>
+  </div>
+
+  <!-- Buy Modal -->
+  <div id="buyModal" class="modal hidden">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">×</button>
+      <h2>Payment - QRIS</h2>
+      <p>Scan QRIS di bawah untuk melakukan pembayaran.</p>
+      <div class="qris-box">
+        <div class="qris-placeholder">
+          <img src="https://i.imghippo.com/files/Mw1483Cc.png" alt="QRIS Payment" style="max-width:200px;height:auto;border-radius:8px;">
+        </div>
+      </div>
+      <div class="buy-form" style="margin-top:12px;">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <div style="flex:1;min-width:180px;">
+            <label for="buyInputName">Username / Nama (panel)</label>
+            <input id="buyInputName" type="text" placeholder="username (optional)" style="width:100%;padding:8px;margin-top:4px;" />
+          </div>
+          <div style="flex:1;min-width:180px;">
+            <label for="buyInputPassword">Password (panel)</label>
+            <input id="buyInputPassword" type="text" placeholder="password (optional)" style="width:100%;padding:8px;margin-top:4px;" />
+          </div>
+        </div>
+        <div style="margin-top:8px;display:flex;gap:8px;">
+          <button id="createQrisBtn" class="btn btn-primary">Buat QRIS & Lihat</button>
+          <button id="modalCloseBtn2" class="btn btn-secondary">Tutup</button>
+        </div>
+      </div>
+      <p style="font-size:14px;color:#aaa;margin:12px 0;">Setelah pembayaran, lanjutkan ke WhatsApp untuk konfirmasi.</p>
+      <div class="modal-actions">
+        <a id="waContinue" class="btn btn-primary" target="_blank">Lanjutkan ke WhatsApp</a>
+        <button id="cancelQrisBtn" class="btn btn-warning" style="display:none;margin-left:8px;">Batal Pembayaran</button>
+        <button id="modalCloseBtn" class="btn btn-secondary">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notifications Container -->
+  <div id="notifContainer" class="notif-container"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
